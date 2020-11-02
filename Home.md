@@ -20,7 +20,7 @@ Wireframes
 
 This app will consist of a single screen with game board, game controls, and links to the Github, my LinkedIn, and the About modal. User will be allowed to move the condiments to fix the order and place the burger on the grill to cook.
 
-[https://wireframe.cc/uhOUem](Over Grilled Wireframe)
+[Over Grilled Wireframe](https://wireframe.cc/uhOUem)
 ## Implementation Timeline
 
 **Day 1**
