@@ -20,7 +20,7 @@ Over Grilled is a game where a user is given orders and creates the right burger
 
 This app will consist of a single screen with game board, game controls, and links to the Github, my LinkedIn, and the About modal. User will be allowed to move the condiments to fix the order and place the burger on the grill to cook.
 
-[!image](https://github.com/jonathan-dwight/over-grilled/blob/main/images/wireframe.png)
+![image](https://github.com/jonathan-dwight/over-grilled/blob/main/images/wireframe.png)
 
 [Over Grilled Wireframe](https://wireframe.cc/uhOUem)
 ## Implementation Timeline
