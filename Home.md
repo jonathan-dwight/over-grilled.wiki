@@ -4,10 +4,9 @@
 
 Over Grilled is a game where a user is given orders and creates the right burger in a specific time
 * Start the board
-* Order comes in from the board 
-* Place burgers on grill to cook and then cooking 
-* Place orders specificity onto the plate
-* Send order out
+* Click on burger item and have it placed on plate
+* Random burger is placed in order window
+* Send order out through click
 * Difficulty increases over time
 * RULES and Production README
 
@@ -16,7 +15,7 @@ Over Grilled is a game where a user is given orders and creates the right burger
 * HTML 5
 * CSS 
 
-##Wireframes
+## Wireframes
 
 This app will consist of a single screen with game board, game controls, and links to the Github, my LinkedIn, and the About modal. User will be allowed to move the condiments to fix the order and place the burger on the grill to cook.
 
@@ -29,11 +28,11 @@ This app will consist of a single screen with game board, game controls, and lin
 * Dedicate time to learning canvas and how to set it up with vanilla JS. Figure out the necessary node modules and write the basic entry file and bare bones files of the MVP's.
 
 **Day 2**
-* Build out the layout of the game and figure how to have the items move and be placed.
+* Build out the layout of the game and figure how to have a click of an item be placed on a plate
 
 **Day 3**
-* Have logic on the burger to where it can be overcooked and has to be discarded
+* Have logic to where the burger in order window is randomized and increasing in difficulty
 
 **Day 4**
-* Have logic for timing of the orders and how specific they get as time moves on
+* Have the orders be checked to see if matched and have score show at end of game
 
